@@ -1,3 +1,5 @@
+_Note from author: this text was written, before I even started on the project. Some things mentioned below have been implemented slightly different._
+
 I want to build a simple-to-use audio player for my little daughter (almost two years old), as she loves listening to music and singing and dancing along. Little as she still is (oh my, but they grow up so fast :-), the "user interface" as well as the device itself need to be as simple and robust as possible.
  
 Also, as she loves rummaging through her childrens' music CDs and finally picking one to listen to, I want to preserve this experience of going through a collection of something physical for her. But when CDs and little kids meet, sooner or later the result will be a scratched or even broken CD and a crying kid. So CDs just won't do.
