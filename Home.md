@@ -14,6 +14,6 @@ There is one knob (for volume/playback control), a slot for the cards and one ho
 
 As you can see in this picture, with the fabric cover removed, the box is made of two parts. The lower part contains the stereo speakers. It's essentially [this design](https://www.der-akustische-untergrund.de/speakers/projects-for-beginners/d-a-u-sica-mini-tqwt/) with the two speakers glued together at the bottoms.
 
-The upper part contains the [Electronics](https://github.com/metalmax83/blast/wiki/Electronics).
+The upper part contains the [Electronics](https://github.com/metalmax83/blast/wiki/Electronics). Essential part of those is the [power supply](https://github.com/metalmax83/blast/wiki/Power-supply).
 
 Read more about [how blast works](https://github.com/metalmax83/blast/wiki/How-blast-works).
