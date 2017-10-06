@@ -1,7 +1,7 @@
 ## Null Series
 * [Home](https://github.com/metalmax83/blast/wiki)
 * [Case](https://github.com/metalmax83/blast/wiki/Case)
-* [Electronics](https://github.com/metalmax83/blast/wiki/Electronics
+* [Electronics](https://github.com/metalmax83/blast/wiki/Electronics)
 * [Software](https://github.com/metalmax83/blast/wiki/Software)
 
 ## First Prototype
