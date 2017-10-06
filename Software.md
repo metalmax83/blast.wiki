@@ -22,10 +22,24 @@ Two exceptions need more detailed explaining:
 * checkForWiFi()
 * rename()
 
-checkForWiFi() does the following: it looks in the media folder for a wlan.txt file. If it finds one, it interpretes the first line as an SSID and the second line as the corresponding password. It then gathers two config files from the linux system: /etc/network/interfaces and /etc/wpa_supplicant/wpa_supplicant.conf. It changes the permissions, edits the files, changes the permissions back and copies them back to the original locations. Why all that nonsense you ask? Rightly so!
+## checkForWiFi() 
+does the following: it looks in the media folder for a wlan.txt file. If it finds one, it interpretes the first line as an SSID and the second line as the corresponding password. It then gathers two config files from the linux system: /etc/network/interfaces and /etc/wpa_supplicant/wpa_supplicant.conf. It changes the permissions, edits the files, changes the permissions back and copies them back to the original locations. Why all that nonsense you ask? Rightly so!
 I do not have any ports (usb or otherwise) on the outside, so for interfacing blast, it has to be in a WiFi network, if I do not want to open it all the time. The media folder is configured as a read/write SMB share at startup. At first, this was only for adding media, but then I thought, why not use it to get WiFi information into the device.
 
 So, what happens if you are far from any network listed in the config files and need to access blast? There is kind of a fallback network stored in the configs. Just take your smartphone, set it to hotspot mode with the according SSID and password and, voila, you have access to blast. 
 
 For this approach to work, the above mentioned config files have to be configured to operate wlan0 in roaming mode. Just google it, there are tons of instructions on how to do that.
 
+## rename()
+walks through the media folder an eliminates any umlauts, ß and most importantly white spaces from folder and filenames.
+I do that as a workaround, for mplayer showed some pretty unexpected behaviour when dealing with this kind of stuff. After hours of futily trying to find a solution, I thought "F*** it!" and opted for this workaround. It's pretty dirty, because parts of it are also done in the readQR() function, so perhaps I'll clean it up some time. But it works!
+
+## Todos for getting the script to run
+* Build blast (actual building with saws, hammers, glue and whatnot... ;-) )
+* Install qrtools.
+* Configure WiFi to operate in roaming mode.
+* Create a folder /home/pi/blast and put the script and KY040.py in it.
+* Create a folder ./media inside it.
+* Share this folder with read and write permissions and put your media files into it. Folder structure is ./artist/album/, track naming does not matter.
+* Create a crontab with @reboot in the beginning to call the script at boottime.
+* Give the box to your little kid and enjoy the shining eyes and laughter. :-)
