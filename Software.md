@@ -38,7 +38,7 @@ I do that as a workaround, for mplayer showed some pretty unexpected behaviour w
 * Build blast (actual building with saws, hammers, glue and whatnot... ;-) )
 * Install qrtools.
 * Configure WiFi to operate in roaming mode.
-* Create a folder /home/pi/blast and put the script and KY040.py in it.
+* Create a folder /home/pi/blast and put the script, KY040.py and a fifo named "mplayerfifo" in it.
 * Create a folder ./media inside it.
 * Share this folder with read and write permissions and put your media files into it. Folder structure is ./artist/album/, track naming does not matter.
 * Create a crontab with @reboot in the beginning to call the script at boottime.
