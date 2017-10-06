@@ -4,6 +4,9 @@ Connected to the RPi are a RPiCam for QR decoding and a USB soundcard. The sound
 The GPIO pins interface the switch for detecting wether a card is inserted in the slot, the KY-040 rotary encoder for volume and playback control and a bright 12V LED as light source for the camera via two npn transistors in Darlington wiring.
 
 Apart from that, there is the power supply. It was very complicated in the prototype and thus in dire need of simplification. The null series device can be plugged directly to mains. Directly behind is a 240VAC-12VDC switching power supply. 
+
 Parallel to its output is a battery pack consisting of three 18650 LiIon batteries wired serially to get 11.xV with a little [battery management system PCB](https://de.aliexpress.com/item/3S-20A-Li-ion-Lithium-Battery-18650-Charger-PCB-BMS-Protection-Board-12-6V-Cell-64x20x3/32807864229.html?spm=a2g0s.9042311.0.0.iFx0mJ) to take care of charging and uncharging. It is very cheap, but works great. With it, there is no need to manually switch between charging and uncharging. Plug in mains and it charges, unplug and it powers the whole device. It switches really fast, so the whole system stays online during plugging and unplugging. I wired together the board an batteries and wrapped the whole thing in tape with just two wires coming out, dead simple once assembled.
-Then, there is a power switch which just (dis)connects the plus wire. Note, that the battery pack is connected _before_ the switch so that it can be charged with the swich in "off" position. 
+
+Then, there is a power switch which just (dis)connects the plus wire. Note, that the battery pack is connected _before_ the switch so that it can be charged with the swich in "off" position.
+ 
 The 12V are for amp and LED, but 5V are required for the RPi. That is taken care of by a stepdown PCB, to which the RPi is connected on the output side.
