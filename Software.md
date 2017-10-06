@@ -42,4 +42,6 @@ I do that as a workaround, for mplayer showed some pretty unexpected behaviour w
 * Create a folder ./media inside it.
 * Share this folder with read and write permissions and put your media files into it. Folder structure is ./artist/album/, track naming does not matter.
 * Create a crontab with @reboot in the beginning to call the script at boottime.
+* Make some plywood cards like these for your media:
+![](https://github.com/metalmax83/blast/blob/master/Pictures/IMG_20170727_201328.jpg)
 * Give the box to your little kid and enjoy the shining eyes and laughter. :-)
