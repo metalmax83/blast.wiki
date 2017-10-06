@@ -1,5 +1,6 @@
 ## Null Series
 * [Home](https://github.com/metalmax83/blast/wiki)
+* [Case](https://github.com/metalmax83/blast/wiki/Case)
 
 ## First Prototype
 * [Home](https://github.com/metalmax83/blast/wiki/Home_Old)
