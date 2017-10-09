@@ -37,5 +37,5 @@ The 12V are for amp and LED, but 5V are required for the RPi. That is taken care
 * Stepdown converter 12V->5V (2A output)
 * 2-pin power jack
 * 1-pole power switch
-* 3 1850 batteries
+* 3 18650 LiIon batteries
 * Battery management system PCB
