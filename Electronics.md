@@ -27,8 +27,8 @@ The 12V are for amp and LED, but 5V are required for the RPi. That is taken care
 * Bright LED bulb (I use a [12v 1W](https://www.amazon.de/gp/product/B00ZTZ8VCA/ref=oh_aui_search_detailpage?ie=UTF8&psc=1))
 * 2 npn transistors for switching the LED (used in Darlington wiring)
 * Mono audio amplifier board
-* USB soundcard (I have [one of these](https://www.amazon.de/gp/product/B01N905VOY/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
-* Audio ground loop isolator / noise filter (e.g. [this one](https://www.amazon.de/gp/product/B01LX0H29W/ref=oh_aui_detailpage_o05_s00?ie=UTF8&psc=1)
+* USB soundcard (I have [one of these](https://www.amazon.de/gp/product/B01N905VOY/ref=oh_aui_search_detailpage?ie=UTF8&psc=1))
+* Audio ground loop isolator / noise filter (e.g. [this one](https://www.amazon.de/gp/product/B01LX0H29W/ref=oh_aui_detailpage_o05_s00?ie=UTF8&psc=1))
 * Some resistors (for voltage summing the stereo channels and level gain adjustment)
 * Consumables (wires, jumper cables, screws, hot glue, terminals, shrink wraps, cable ties, etc)
 
