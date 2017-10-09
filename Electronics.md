@@ -10,3 +10,32 @@ Parallel to its output is a battery pack consisting of three 18650 LiIon batteri
 Then, there is a power switch which just (dis)connects the plus wire. Note, that the battery pack is connected _before_ the switch so that it can be charged with the swich in "off" position.
  
 The 12V are for amp and LED, but 5V are required for the RPi. That is taken care of by a stepdown PCB, to which the RPi is connected on the output side.
+
+## Parts list
+
+### For the speaker
+* Speaker SICA 3.5 H1 CS
+* Coil 0.68mH, 0.4 Ohms
+* Resistor 10 Ohms, 10W
+* Bipolar Electrolyt Capacitor 10uF
+* Speaker grille
+
+### Electronics
+* Raspberry Pi 3 (or any other as long as it has WiFi)
+* Raspberry Pi Camera module
+* KY-040 rotary encoder
+* Bright LED bulb (I use a [12v 1W](https://www.amazon.de/gp/product/B00ZTZ8VCA/ref=oh_aui_search_detailpage?ie=UTF8&psc=1))
+* 2 npn transistors for switching the LED (used in Darlington wiring)
+* Mono audio amplifier board
+* USB soundcard (I have [one of these](https://www.amazon.de/gp/product/B01N905VOY/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
+* Audio ground loop isolator / noise filter (e.g. [this one](https://www.amazon.de/gp/product/B01LX0H29W/ref=oh_aui_detailpage_o05_s00?ie=UTF8&psc=1)
+* Some resistors (for voltage summing the stereo channels and level gain adjustment)
+* Consumables (wires, jumper cables, screws, hot glue, terminals, shrink wraps, cable ties, etc)
+
+### Power supply
+* Switching PS PCB 240V AC (or 110V) to 12V DC
+* Stepdown converter 12V->5V (2A output)
+* 2-pin power jack
+* 1-pole power switch
+* 3 1850 batteries
+* Battery management system PCB
